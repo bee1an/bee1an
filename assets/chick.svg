@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="114" height="102" viewBox="0 0 38 34">
+<style>
+@media (prefers-reduced-motion: no-preference) {
+  .pet { animation: hop 4.25s ease-in-out -3.46s infinite }
+  .shadow { animation: shrink 4.25s ease-in-out -3.46s infinite }
+  .heart { animation: love 4.25s ease-out -3.46s infinite }
+}
+@keyframes hop {
+  0%,8%,28%,42%,100% { transform:translateY(0) }
+  4%,22%,37% { transform:translateY(1px) }
+  15% { transform:translateY(-3px) }
+  33% { transform:translateY(-1px) }
+}
+@keyframes shrink { 0%,8%,26%,100% { opacity:.44 } 15% { opacity:.17 } }
+@keyframes love {
+  0%,10% { opacity:0; transform: translateY(4px) }
+  14%,37% { opacity:1 }
+  53%,100% { opacity:0; transform: translateY(-3px) }
+}
+</style>
+<g shape-rendering="crispEdges">
+<path fill="#836bb3" d="M10 29h18v1h2v1h-2v1H10v-1H8v-1h2z" class="shadow" opacity=".44"/>
+<g class="pet">
+<path fill="#352653" d="M15 11h1v1h-1zM17 11h2v1h-2zM14 12h1v1h-1zM16 12h1v1h-1zM19 12h1v1h-1zM15 13h1v1h-1zM18 13h1v1h-1zM13 14h7v1h-7zM11 15h2v1h-2zM20 15h2v1h-2zM10 16h1v1h-1zM22 16h1v1h-1zM10 17h1v1h-1zM22 17h1v1h-1zM9 18h1v1h-1zM23 18h1v1h-1zM9 19h1v1h-1zM13 19h2v1h-2zM19 19h2v1h-2zM23 19h1v1h-1zM9 20h1v1h-1zM13 20h2v1h-2zM19 20h2v1h-2zM23 20h1v1h-1zM9 21h1v1h-1zM23 21h1v1h-1zM10 22h1v1h-1zM23 22h1v1h-1zM26 22h2v1h-2zM10 23h1v1h-1zM23 23h3v1h-3zM27 23h1v1h-1zM9 24h1v1h-1zM27 24h1v1h-1zM9 25h1v1h-1zM26 25h1v1h-1zM10 26h1v1h-1zM25 26h1v1h-1zM11 27h2v1h-2zM23 27h2v1h-2zM13 28h10v1h-10zM14 29h1v1h-1zM17 29h1v1h-1zM19 29h1v1h-1zM22 29h1v1h-1z"/>
+<path fill="#fff8df" d="M13 15h1v1h-1zM11 16h2v1h-2zM11 17h1v1h-1zM15 22h5v1h-5zM14 23h7v1h-7zM15 24h6v1h-6zM15 25h7v1h-7zM14 26h7v1h-7z"/>
+<path fill="#ff879a" d="M11 21h2v1h-2zM21 21h2v1h-2z"/>
+<path fill="#f69b3e" d="M18 12h1v1h-1zM17 13h1v1h-1zM16 20h3v1h-3zM15 21h5v1h-5zM26 23h1v1h-1zM11 24h3v1h-3zM25 24h2v1h-2zM10 25h5v1h-5zM24 25h2v1h-2zM11 26h3v1h-3zM21 26h4v1h-4zM13 27h10v1h-10zM15 29h2v1h-2zM20 29h2v1h-2z"/>
+<path fill="#ffdc53" d="M15 12h1v1h-1zM17 12h1v1h-1zM16 13h1v1h-1zM14 15h6v1h-6zM13 16h9v1h-9zM12 17h10v1h-10zM10 18h13v1h-13zM10 19h3v1h-3zM15 19h4v1h-4zM21 19h2v1h-2zM10 20h3v1h-3zM15 20h1v1h-1zM21 20h2v1h-2zM10 21h1v1h-1zM13 21h2v1h-2zM20 21h1v1h-1zM11 22h4v1h-4zM20 22h3v1h-3zM11 23h3v1h-3zM21 23h2v1h-2zM10 24h1v1h-1zM14 24h1v1h-1zM21 24h4v1h-4zM22 25h2v1h-2z"/>
+</g>
+<g class="heart">
+<path fill="#ff698f" d="M29 7h2v1h1V7h2v1h1v2h-1v1h-1v1h-1v1h-1v-1h-1v-1h-1v-1h-1V8h1z"/>
+<rect x="29" y="8" width="1" height="1" fill="#ffcd9b"/>
+</g>
+<path fill="#f9b85f" d="M5 16h3v1h-3zM6 15h1v3h-1z"/>
+</g>
+</svg>

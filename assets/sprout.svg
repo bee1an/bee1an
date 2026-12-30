@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="114" height="102" viewBox="0 0 38 34">
+<style>
+@media (prefers-reduced-motion: no-preference) {
+  .pet { animation: hop 4.25s ease-in-out -0.55s infinite }
+  .shadow { animation: shrink 4.25s ease-in-out -0.55s infinite }
+  .heart { animation: love 4.25s ease-out -0.55s infinite }
+}
+@keyframes hop {
+  0%,8%,28%,42%,100% { transform:translateY(0) }
+  4%,22%,37% { transform:translateY(1px) }
+  15% { transform:translateY(-3px) }
+  33% { transform:translateY(-1px) }
+}
+@keyframes shrink { 0%,8%,26%,100% { opacity:.44 } 15% { opacity:.17 } }
+@keyframes love {
+  0%,10% { opacity:0; transform: translateY(4px) }
+  14%,37% { opacity:1 }
+  53%,100% { opacity:0; transform: translateY(-3px) }
+}
+</style>
+<g shape-rendering="crispEdges">
+<path fill="#836bb3" d="M10 29h18v1h2v1h-2v1H10v-1H8v-1h2z" class="shadow" opacity=".44"/>
+<g class="pet">
+<path fill="#352653" d="M14 11h4v1h-4zM22 11h3v1h-3zM13 12h1v1h-1zM18 12h1v1h-1zM21 12h1v1h-1zM25 12h1v1h-1zM13 13h1v1h-1zM19 13h1v1h-1zM21 13h1v1h-1zM25 13h1v1h-1zM14 14h2v1h-2zM19 14h1v1h-1zM23 14h2v1h-2zM16 15h7v1h-7zM19 16h1v1h-1zM16 17h6v1h-6zM14 18h2v1h-2zM22 18h2v1h-2zM13 19h1v1h-1zM24 19h1v1h-1zM12 20h1v1h-1zM25 20h1v1h-1zM11 21h1v1h-1zM26 21h1v1h-1zM11 22h1v1h-1zM26 22h1v1h-1zM10 23h1v1h-1zM15 23h2v1h-2zM20 23h2v1h-2zM27 23h1v1h-1zM10 24h1v1h-1zM15 24h2v1h-2zM20 24h2v1h-2zM27 24h1v1h-1zM10 25h1v1h-1zM18 25h2v1h-2zM27 25h1v1h-1zM10 26h1v1h-1zM17 26h3v1h-3zM27 26h1v1h-1zM10 27h1v1h-1zM27 27h1v1h-1zM11 28h1v1h-1zM26 28h1v1h-1zM12 29h14v1h-14z"/>
+<path fill="#fff8df" d="M14 12h1v1h-1zM15 19h2v1h-2zM14 20h2v1h-2z"/>
+<path fill="#ff879a" d="M12 25h2v1h-2zM23 25h2v1h-2z"/>
+<path fill="#62e1ca" d="M16 18h6v1h-6zM14 19h1v1h-1zM17 19h7v1h-7zM13 20h1v1h-1zM16 20h9v1h-9zM12 21h14v1h-14zM12 22h14v1h-14zM11 23h4v1h-4zM17 23h3v1h-3zM22 23h5v1h-5zM11 24h4v1h-4zM17 24h3v1h-3zM22 24h5v1h-5zM11 25h1v1h-1zM14 25h4v1h-4zM20 25h3v1h-3zM25 25h1v1h-1zM11 26h6v1h-6zM20 26h5v1h-5zM12 27h12v1h-12zM15 28h7v1h-7z"/>
+<path fill="#299faf" d="M26 25h1v1h-1zM25 26h2v1h-2zM11 27h1v1h-1zM24 27h3v1h-3zM12 28h3v1h-3zM22 28h4v1h-4z"/>
+<path fill="#93d966" d="M15 12h3v1h-3zM22 12h3v1h-3zM14 13h5v1h-5zM20 13h1v1h-1zM22 13h3v1h-3zM16 14h3v1h-3zM20 14h3v1h-3z"/>
+</g>
+<g class="heart">
+<path fill="#ff698f" d="M29 7h2v1h1V7h2v1h1v2h-1v1h-1v1h-1v1h-1v-1h-1v-1h-1v-1h-1V8h1z"/>
+<rect x="29" y="8" width="1" height="1" fill="#ffcd9b"/>
+</g>
+<path fill="#f9b85f" d="M5 16h3v1h-3zM6 15h1v3h-1z"/>
+</g>
+</svg>
